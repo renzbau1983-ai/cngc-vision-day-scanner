@@ -693,7 +693,7 @@ body {
 
         <div class="countdown-number">
 
-            <span id="countdown-number">6</span>
+            <span id="countdown-number">4</span>
 
             <small>RESETTING</small>
 
@@ -736,7 +736,7 @@ const countdownProgress =
 
       function startCountdown() {
 
-    let seconds = 6;
+    let seconds = 4;
 
     countdownContainer.style.display = "flex";
 
@@ -754,7 +754,7 @@ const countdownProgress =
         countdownNumber.textContent = seconds;
 
         const progress =
-    circumference * (1 - seconds / 6);
+    circumference * (1 - seconds / 4);
 
 countdownProgress.style.strokeDashoffset =
     -progress;
@@ -765,7 +765,7 @@ countdownProgress.style.strokeDashoffset =
 
             countdownContainer.style.display = "none";
 
-            countdownNumber.textContent = "6";
+            countdownNumber.textContent = "4";
 
             countdownProgress.style.strokeDashoffset =
                 "0";
@@ -782,7 +782,7 @@ countdownProgress.style.strokeDashoffset =
 
     countdownContainer.style.display = "none";
 
-    countdownNumber.textContent = "6";
+    countdownNumber.textContent = "4";
 
     countdownProgress.style.strokeDashoffset = "0";
 
